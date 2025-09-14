@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="./style/projectFourStyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Minesweeper</h1>
+            <div class="controls">
+                <div class="difficulty">
+                    <button class="difficulty-btn active" data-difficulty="beginner">Beginner</button>
+                    <button class="difficulty-btn" data-difficulty="intermediate">Intermediate</button>
+                    <button class="difficulty-btn" data-difficulty="expert">Expert</button>
+                </div>
+                <button id="reset-btn"><i class="fas fa-smile"></i></button>
+            </div>
+            <div class="stats">
+                <div class="mines-counter">
+                    <i class="fas fa-bomb"></i>
+                    <span id="mines-count">10</span>
+                </div>
+                <div class="timer">
+                    <i class="fas fa-clock"></i>
+                    <span id="timer">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="board-wrapper">
+            <div class="game-board" id="game-board"></div>
+        </div>
+
+        <div class="modal" id="game-modal">
+            <div class="modal-content">
+                <h2 id="modal-title">Game Over!</h2>
+                <p id="modal-message">You clicked on a mine!</p>
+                <div class="modal-stats">
+                    <p>Time: <span id="modal-time">0</span> seconds</p>
+                    <p>Difficulty: <span id="modal-difficulty">Beginner</span></p>
+                </div>
+                <button id="play-again-btn">Play Again</button>
+            </div>
+        </div>
+
+        <footer>
+            <div class="instructions-toggle">
+                <button id="instructions-btn">How to Play</button>
+                <div class="instructions" id="instructions">
+                    <h3>How to Play Minesweeper</h3>
+                    <ul>
+                        <li><strong>Left Click:</strong> Reveal a cell</li>
+                        <li><strong>Right Click:</strong> Place or remove a flag</li>
+                        <li><strong>Goal:</strong> Flag all mines without revealing any</li>
+                    </ul>
+                    <p>The numbers indicate how many mines are adjacent to that cell.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="./script/projectFourScript.js"></script>
+</body>
+
+</html>
